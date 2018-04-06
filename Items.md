@@ -1,5 +1,5 @@
 ### Rainbow in a Bottle
-![](http://i63.tinypic.com/iw4shu.png)  
+![](https://raw.githubusercontent.com/iamshift/icons/master/rainbow_bottle.png)  
 Custom item used to create Sacred Water.  
 Drops from Guardians when killed by player.
 
