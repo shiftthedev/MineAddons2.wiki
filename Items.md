@@ -20,11 +20,13 @@ Items used to create the Breaker.
 
 ### Breaker
 ![](https://github.com/iamshift/MineAddons2/blob/master/src/main/resources/assets/mineaddons/textures/items/breaker.png)  
-Used to break unbreakable blocks and nothing else.  
+Tool used to break unbreakable blocks and nothing else.  
 ![](http://i64.tinypic.com/2v7t1km.png)
 
 ### Rib
 ![](https://github.com/iamshift/MineAddons2/blob/master/src/main/resources/assets/mineaddons/textures/items/rib.png)  
+Item used to tame Hellhounds.  
+Drops from Zlamas.  
 
 ### Soul
 ![](https://github.com/iamshift/MineAddons2/blob/master/src/main/resources/assets/mineaddons/textures/items/soul_icon.png)  
@@ -78,6 +80,10 @@ All oredict leaves and saplings should work.
 
 ### Dark Core
 ![](https://github.com/iamshift/MineAddons2/blob/master/src/main/resources/assets/mineaddons/textures/items/dark_core.png)  
+Item used to craft Blazelier.  
+Drops from Witherblaze.
 
 ### Wings of the Void
 ![](https://github.com/iamshift/MineAddons2/blob/master/src/main/resources/assets/mineaddons/textures/items/wings.png)  
+Custom wing that works just like an Elytra.  
+Drops from Voix.
