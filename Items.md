@@ -3,7 +3,7 @@
 Custom item used to create Sacred Water.  
 Drops from Guardians when killed by player.
 
-<img src="https://github.com/favicon.ico" width="48">
+<img src="https://github.com/favicon.ico" width="70">
 
 ### Wither Dust
 ![](https://drive.google.com/open?id=0B-y0osZZBiVoa2p2UG9iZm5VRXc)  
