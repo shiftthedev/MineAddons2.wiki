@@ -19,7 +19,7 @@ A torch that you can change the color of the stick.
 ![](http://i65.tinypic.com/2e308rr.gif)
 
 ### Brainless Shulker
-![]()  
+![](https://github.com/iamshift/MineAddons2/blob/master/src/main/resources/assets/mineaddons/textures/items/brainless_shulker_egg.png)  
 A version of Shulker that don't attack.  
 Spawned using a Brainless Shulker Egg.  
 
@@ -48,7 +48,7 @@ Forgotten Water comes from melting Frozen Forgotten Water.
 Block used to climb like a stair.
 
 ### Lava Sponge
-![](https://github.com/iamshift/MineAddons2/blob/master/src/main/resources/assets/mineaddons/textures/blocks/lava_sponge_dry.png)![](https://github.com/iamshift/MineAddons2/blob/master/src/main/resources/assets/mineaddons/textures/blocks/lava_sponge_wet.png)  
+![](https://github.com/iamshift/MineAddons2/blob/master/src/main/resources/assets/mineaddons/textures/blocks/lava_sponge_dry.png)
 Similar to vanilla sponge but used to remove lava instead.  
 ![](http://i65.tinypic.com/71tg29.png)  
 To clear a wet Lava Sponge just throw it into a Water source.
