@@ -39,6 +39,7 @@ Cursed Water gives entities on it Wither.
 Created by throwing into water source:  
 - Rainbow in a Bottle - Sacred Water
 - Wither Dust - Cursed Water  
+
 Forgotten Water comes from melting Frozen Forgotten Water.  
 (PS: for safety reasons Ocean and Deep Ocean Biomes can't be converted)
 
