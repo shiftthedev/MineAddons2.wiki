@@ -10,12 +10,12 @@
 * [Sushi]()
 * [Super Name Tag]()
 * [Time Skip Clock]()
-* [Colorable Torch]()
 * [Cellulose]()
 * [Dark Core]()
 * [Wings of the Void]()
 
 **Decorations / Blocks**
+* [Colorable Torch]()
 * [Brainless Shulker]()
 * [Blazelier]()
 * [Soul Block]()
