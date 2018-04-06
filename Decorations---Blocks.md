@@ -44,7 +44,11 @@ Forgotten Water comes from melting Frozen Forgotten Water.
 (PS: for safety reasons Ocean and Deep Ocean Biomes can't be converted)
 
 ### Scaffolding
-![]()  
+![](https://github.com/iamshift/MineAddons2/blob/master/src/main/resources/assets/mineaddons/textures/blocks/scaffolding.png)  
+Block used to climb like a stair.
 
 ### Lava Sponge
-![]()  
+![](https://github.com/iamshift/MineAddons2/blob/master/src/main/resources/assets/mineaddons/textures/blocks/lava_sponge_dry.png)![](https://github.com/iamshift/MineAddons2/blob/master/src/main/resources/assets/mineaddons/textures/blocks/lava_sponge_wet.png)  
+Similar to vanilla sponge but used to remove lava instead.  
+![](http://i65.tinypic.com/71tg29.png)  
+To clear a wet Lava Sponge just throw it into a Water source.
