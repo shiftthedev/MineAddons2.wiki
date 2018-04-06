@@ -30,12 +30,13 @@ Similar to Creeper it spawns in Overworld.
 
 ### Ghost Rider
 Custom Overworld Boss.  
-Needs to be spawn in an ![altar](https://github.com/iamshift/MineAddons2/blob/master/wiki_imgs/ghost_altar.png).
+Needs to be spawn in an [altar](https://github.com/iamshift/MineAddons2/blob/master/wiki_imgs/ghost_altar.png).
 
 ### Witherblaze
 Custom Nether Boss.  
-Needs to be spawn in an ![altar](https://github.com/iamshift/MineAddons2/blob/master/wiki_imgs/witherblaze_altar.png).
+Needs to be spawn in an [altar](https://github.com/iamshift/MineAddons2/blob/master/wiki_imgs/witherblaze_altar.png).
+
 
 ### Voix
 Custom The End Boss.  
-Needs to be spawn in an ![altar](https://github.com/iamshift/MineAddons2/blob/master/wiki_imgs/voix_altar.png).
+Needs to be spawn in an [altar](https://github.com/iamshift/MineAddons2/blob/master/wiki_imgs/voix_altar.png).
