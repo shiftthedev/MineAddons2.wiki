@@ -30,10 +30,8 @@ Spawned using a Brainless Shulker Egg.
 ![]()  
 
 ### Frozen Forgotten Water
-![]()  
 
 ### Sacred / Cursed / Forgotten Water
-![]()  
 Sacred Water gives entities on it Regen.  
 Cursed Water gives entities on it Wither.  
 Created by throwing into water source:  
