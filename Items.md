@@ -1,7 +1,5 @@
 ### Rainbow in a Bottle
-![](https://raw.githubusercontent.com/iamshift/MineAddons2/master/src/main/resources/assets/mineaddons/textures/items/rainbow_bottle.png){:class="img-responsive"}
-![](https://raw.githubusercontent.com/iamshift/MineAddons2/master/src/main/resources/assets/mineaddons/textures/items/rainbow_bottle.png){:height="500%" width="500%"}
-![](https://raw.githubusercontent.com/iamshift/MineAddons2/master/src/main/resources/assets/mineaddons/textures/items/rainbow_bottle.png){:height="700px" width="400px"}
+![asd](https://raw.githubusercontent.com/iamshift/MineAddons2/master/src/main/resources/assets/mineaddons/textures/items/rainbow_bottle.png){:height="500%" width="500%"}
 Custom item used to create Sacred Water.  
 Drops from Guardians when killed by player.
 
