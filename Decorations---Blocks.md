@@ -17,3 +17,33 @@
 ![](https://github.com/iamshift/MineAddons2/blob/master/src/main/resources/assets/mineaddons/textures/blocks/colorable_torch_black.png)  
 A torch that you can change the color of the stick.
 ![](http://i65.tinypic.com/2e308rr.gif)
+
+### Brainless Shulker
+![]()  
+A version of Shulker that don't attack.  
+Spawned using a Brainless Shulker Egg.  
+
+### Blazelier
+![]()  
+
+### Soul Block
+![]()  
+
+### Frozen Forgotten Water
+![]()  
+
+### Sacred / Cursed / Forgotten Water
+![]()  
+Sacred Water gives entities on it Regen.  
+Cursed Water gives entities on it Wither.  
+Created by throwing into water source:  
+# Rainbow in a Bottle - Sacred Water
+# Wither Dust - Cursed Water  
+Forgotten Water comes from melting Frozen Forgotten Water.  
+(PS: for safety reasons Ocean and Deep Ocean Biomes can't be converted)
+
+### Scaffolding
+![]()  
+
+### Lava Sponge
+![]()  
