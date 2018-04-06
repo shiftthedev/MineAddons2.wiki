@@ -1,14 +1,19 @@
 ### Rainbow in a Bottle
 ![](https://github.com/iamshift/MineAddons2/blob/master/src/main/resources/assets/mineaddons/textures/items/rainbow_bottle.png)  
-Custom item used to create Sacred Water.  
+Item used to create Sacred Water.  
 Drops from Guardians when killed by player.
 
 ### Wither Dust
 ![](https://github.com/iamshift/MineAddons2/blob/master/src/main/resources/assets/mineaddons/textures/items/wither_dust.png)  
-Custom item used to create Cursed Water.  
+Item used to create Cursed Water.  
 Drops from Wither Skeletons when killed by player.
 
 ### Sacred / Cursed / Forgotten Lapis
 ![](https://github.com/iamshift/MineAddons2/blob/master/src/main/resources/assets/mineaddons/textures/items/lapis_sacred.png)![](https://github.com/iamshift/MineAddons2/blob/master/src/main/resources/assets/mineaddons/textures/items/lapis_cursed.png)![](https://github.com/iamshift/MineAddons2/blob/master/src/main/resources/assets/mineaddons/textures/items/lapis_forgotten.png)  
-Custom item used to create Cursed Water.  
-Drops from Wither Skeletons when killed by player.
+Items used to create the Enchanted Items.  
+Made by throwing Lapis into Sacred / Cursed / Forgotten Water.
+
+### Enchanted Bone / Diamond / Star
+![](https://github.com/iamshift/MineAddons2/blob/master/src/main/resources/assets/mineaddons/textures/items/enchanted_bone.png)![](https://github.com/iamshift/MineAddons2/blob/master/src/main/resources/assets/mineaddons/textures/items/enchanted_diamond.png)![](https://github.com/iamshift/MineAddons2/blob/master/src/main/resources/assets/mineaddons/textures/items/enchanted_star.png)  
+Items used to create the Breaker.  
+(INSERT CRAFT)
