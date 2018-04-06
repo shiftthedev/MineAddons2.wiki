@@ -31,15 +31,22 @@ Used to break unbreakable blocks and nothing else.
 
 ### Ancient Essence
 ![](https://github.com/iamshift/MineAddons2/blob/master/src/main/resources/assets/mineaddons/textures/items/ancient_essence.png)  
+Item that drops from Ancient Carps.  
+Used to create Brainless Shulkers.  
 
 ### Sushi
 ![](https://github.com/iamshift/MineAddons2/blob/master/src/main/resources/assets/mineaddons/textures/items/sushi.png)  
+Food.  
 
 ### Super Name Tag
 ![](https://github.com/iamshift/MineAddons2/blob/master/src/main/resources/assets/mineaddons/textures/items/supertag_icon.png)  
+A name tag that sets the entity name an makes it always visible.  
+![](http://i68.tinypic.com/1zbq4o0.png)
 
 ### Time Skip Clock
 ![](https://github.com/iamshift/MineAddons2/blob/master/src/main/resources/assets/mineaddons/textures/items/time_skip_clock.png)  
+A clock that allows you to move time foward.
+![](http://i63.tinypic.com/2csc3ms.png)
 
 ### Colorable Torch
 ![](https://github.com/iamshift/MineAddons2/blob/master/src/main/resources/assets/mineaddons/textures/blocks/colorable_torch_white.png)
@@ -57,10 +64,15 @@ Used to break unbreakable blocks and nothing else.
 ![](https://github.com/iamshift/MineAddons2/blob/master/src/main/resources/assets/mineaddons/textures/blocks/colorable_torch_brown.png)
 ![](https://github.com/iamshift/MineAddons2/blob/master/src/main/resources/assets/mineaddons/textures/blocks/colorable_torch_green.png)
 ![](https://github.com/iamshift/MineAddons2/blob/master/src/main/resources/assets/mineaddons/textures/blocks/colorable_torch_red.png)
-![](https://github.com/iamshift/MineAddons2/blob/master/src/main/resources/assets/mineaddons/textures/blocks/colorable_torch_black.png)
+![](https://github.com/iamshift/MineAddons2/blob/master/src/main/resources/assets/mineaddons/textures/blocks/colorable_torch_black.png)  
+A torch that you can change the color of the stick.
+![](http://i65.tinypic.com/2e308rr.gif)
 
 ### Cellulose
 ![](https://github.com/iamshift/MineAddons2/blob/master/src/main/resources/assets/mineaddons/textures/items/cellulose.png)  
+Custom item used to crafting Lava Sponge.  
+![](http://i66.tinypic.com/1o0utv.gif)  
+All oredict leaves and saplings should work.
 
 ### Dark Core
 ![](https://github.com/iamshift/MineAddons2/blob/master/src/main/resources/assets/mineaddons/textures/items/dark_core.png)  
