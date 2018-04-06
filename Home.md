@@ -49,4 +49,5 @@
 * [Liquid Fiberglass]()
 * [Infused Soul Block]()
 * [Infused Diamond Armor]()
+* [Liquid Star]()
 * [Ultimate Armor]()
