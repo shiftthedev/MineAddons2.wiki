@@ -16,4 +16,4 @@ Made by throwing Lapis into Sacred / Cursed / Forgotten Water.
 ### Enchanted Bone / Diamond / Star
 ![](https://github.com/iamshift/MineAddons2/blob/master/src/main/resources/assets/mineaddons/textures/items/enchanted_bone.png)![](https://github.com/iamshift/MineAddons2/blob/master/src/main/resources/assets/mineaddons/textures/items/enchanted_diamond.png)![](https://github.com/iamshift/MineAddons2/blob/master/src/main/resources/assets/mineaddons/textures/items/enchanted_star.png)  
 Items used to create the Breaker.  
-(INSERT CRAFT)
+![](http://i66.tinypic.com/2lc4fio.png)![](http://i63.tinypic.com/2m2fcex.png)![](http://i64.tinypic.com/1z2f87b.png)
