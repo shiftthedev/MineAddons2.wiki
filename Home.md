@@ -39,8 +39,8 @@
 
 **Extra**
 * [Elytra Laucher (Sneak + Rocket)]()
-* [Rocket Boots Enchantment]()
-* [Elytra / Wings Enchantment]()
+* [Rocket Boots Enchantment (Drops from Bosses)]()
+* [Elytra / Wings Enchantment (Drops from Bosses)]()
 * [Sponge Recipe]()
 
 **Fibergrlass (Tinker's Addon)**
