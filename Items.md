@@ -36,7 +36,7 @@ Used to break unbreakable blocks and nothing else.
 ![](https://github.com/iamshift/MineAddons2/blob/master/src/main/resources/assets/mineaddons/textures/items/sushi.png)  
 
 ### Super Name Tag
-![](https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/b/be/Name_Tag.png?version=2bad7e5bafd57f00c899906525c155ea)  
+![](https://github.com/iamshift/MineAddons2/blob/master/src/main/resources/assets/mineaddons/textures/items/supertag_icon.png)  
 
 ### Time Skip Clock
 ![](https://github.com/iamshift/MineAddons2/blob/master/src/main/resources/assets/mineaddons/textures/items/time_skip_clock.png)  
