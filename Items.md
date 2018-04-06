@@ -28,6 +28,8 @@ Used to break unbreakable blocks and nothing else.
 
 ### Soul
 ![](https://github.com/iamshift/MineAddons2/blob/master/src/main/resources/assets/mineaddons/textures/items/soul_icon.png)  
+Item used to create Soul Blocks.  
+Drops from custom mobs in the Nether.  
 
 ### Ancient Essence
 ![](https://github.com/iamshift/MineAddons2/blob/master/src/main/resources/assets/mineaddons/textures/items/ancient_essence.png)  
