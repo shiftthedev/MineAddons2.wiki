@@ -22,3 +22,33 @@ Items used to create the Breaker.
 ![](https://github.com/iamshift/MineAddons2/blob/master/src/main/resources/assets/mineaddons/textures/items/breaker.png)  
 Used to break unbreakable blocks and nothing else.  
 ![](http://i64.tinypic.com/2v7t1km.png)
+
+### Rib
+![](https://github.com/iamshift/MineAddons2/blob/master/src/main/resources/assets/mineaddons/textures/items/rib.png)  
+
+### Soul
+![](https://github.com/iamshift/MineAddons2/blob/master/src/main/resources/assets/mineaddons/textures/items/soul_icon.png)  
+
+### Ancient Essence
+![](https://github.com/iamshift/MineAddons2/blob/master/src/main/resources/assets/mineaddons/textures/items/ancient_essence.png)  
+
+### Sushi
+![](https://github.com/iamshift/MineAddons2/blob/master/src/main/resources/assets/mineaddons/textures/items/sushi.png)  
+
+### Super Name Tag
+![](https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/b/be/Name_Tag.png?version=2bad7e5bafd57f00c899906525c155ea)  
+
+### Time Skip Clock
+![](https://github.com/iamshift/MineAddons2/blob/master/src/main/resources/assets/mineaddons/textures/items/time_skip_clock.png)  
+
+### Colorable Torch
+![]()  
+
+### Cellulose
+![](https://github.com/iamshift/MineAddons2/blob/master/src/main/resources/assets/mineaddons/textures/items/cellulose.png)  
+
+### Dark Core
+![](https://github.com/iamshift/MineAddons2/blob/master/src/main/resources/assets/mineaddons/textures/items/dark_core.png)  
+
+### Wings of the Void
+![](https://github.com/iamshift/MineAddons2/blob/master/src/main/resources/assets/mineaddons/textures/items/wings.png)  
