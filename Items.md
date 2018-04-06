@@ -17,3 +17,8 @@ Made by throwing Lapis into Sacred / Cursed / Forgotten Water.
 ![](https://github.com/iamshift/MineAddons2/blob/master/src/main/resources/assets/mineaddons/textures/items/enchanted_bone.png)![](https://github.com/iamshift/MineAddons2/blob/master/src/main/resources/assets/mineaddons/textures/items/enchanted_diamond.png)![](https://github.com/iamshift/MineAddons2/blob/master/src/main/resources/assets/mineaddons/textures/items/enchanted_star.png)  
 Items used to create the Breaker.  
 ![](http://i66.tinypic.com/28v91s2.gif)
+
+### Breaker
+![](https://github.com/iamshift/MineAddons2/blob/master/src/main/resources/assets/mineaddons/textures/items/breaker.png)  
+Used to break unbreakable blocks and nothing else.  
+![](http://i64.tinypic.com/2v7t1km.png)
