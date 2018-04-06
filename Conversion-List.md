@@ -11,7 +11,7 @@ Zombie Horse <-> Horse
 Killer Rabbit <-> Rabbit  
 PigZombie <-> Zombie  
 
-True Creeper <-> Peace Creaper
-Zlama <-> Llama
-iSheep <-> Sheep
+True Creeper <-> Peace Creaper  
+Zlama <-> Llama  
+iSheep <-> Sheep  
 Hellhound <-> Wolf
