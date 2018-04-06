@@ -24,12 +24,14 @@ A version of Shulker that don't attack.
 Spawned using a Brainless Shulker Egg.  
 
 ### Blazelier
-![]()  
+![](https://github.com/iamshift/MineAddons2/blob/master/src/main/resources/assets/mineaddons/textures/items/blazelier.png)  
+Custom light source.  
 
 ### Soul Block
-![]()  
+![](https://github.com/iamshift/MineAddons2/blob/master/src/main/resources/assets/mineaddons/textures/blocks/soul_block.png)  
 
 ### Frozen Forgotten Water
+![](https://github.com/iamshift/MineAddons2/blob/master/src/main/resources/assets/mineaddons/textures/blocks/frozen_forgotten_icon.png)
 
 ### Sacred / Cursed / Forgotten Water
 Sacred Water gives entities on it Regen.  
