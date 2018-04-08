@@ -28,10 +28,10 @@ Boots - Jump
 Smelt Nether Stars in a Tinker's Smeltery.  
 
 ### Ultimate Armor
-![](https://github.com/iamshift/MineAddons2/blob/master/src/main/resources/assets/mineaddons/textures/items/ultimate_helmet.png)
-![](https://github.com/iamshift/MineAddons2/blob/master/src/main/resources/assets/mineaddons/textures/items/ultimate_chestplate.png)
-![](https://github.com/iamshift/MineAddons2/blob/master/src/main/resources/assets/mineaddons/textures/items/ultimate_leggings.png)
-![](https://github.com/iamshift/MineAddons2/blob/master/src/main/resources/assets/mineaddons/textures/items/ultimate_boots.png)  
+![](https://github.com/iamshift/MineAddons2/blob/master/wiki_imgs/ultimate_helmet.png)
+![](https://github.com/iamshift/MineAddons2/blob/master/wiki_imgs/ultimate_chestplate.png)
+![](https://github.com/iamshift/MineAddons2/blob/master/wiki_imgs/ultimate_leggings.png)
+![](https://github.com/iamshift/MineAddons2/blob/master/wiki_imgs/ultimate_boots.png)  
 Place a Infused Diamond Armor in a Casting Table and pour Liquid Star on it.  
 Each part give a buff:   
 Helmet - Night Vision  
