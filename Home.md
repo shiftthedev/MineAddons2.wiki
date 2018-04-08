@@ -1,3 +1,5 @@
+![](https://github.com/iamshift/MineAddons2/blob/master/wiki_imgs/stuff.png)  
+
 **Items**
 * [Rainbow in a Bottle](https://github.com/iamshift/MineAddons2/wiki/Items#rainbow-in-a-bottle)
 * [Wither Dust](https://github.com/iamshift/MineAddons2/wiki/Items#wither-dust)
