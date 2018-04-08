@@ -1,3 +1,5 @@
+![](https://github.com/iamshift/MineAddons2/blob/master/wiki_imgs/entities.png)
+
 ### Ender Carp
 A new flying mob that spawns in The End.  
 
