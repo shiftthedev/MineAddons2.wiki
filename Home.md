@@ -43,7 +43,7 @@
 * [Elytra / Wings Enchantment (Drops from Bosses)]()
 * [Sponge Recipe]()
 
-**Fibergrlass (Tinker's Addon)**
+**Fibergrlass (Tinkers' Addon)**
 * [Glass Pile]()
 * [Fiberglass]()
 * [Liquid Fiberglass]()
