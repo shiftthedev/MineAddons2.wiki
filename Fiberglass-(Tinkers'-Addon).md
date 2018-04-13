@@ -9,6 +9,12 @@ Smelt glass to obtain.
 ### Liquid Fiberglass
 Smelt Glass Pile / Fiberglass or any fiberglass item in a Tinker's Smeltery.
 
+### Fiberglass Tools
+Tinkers' tools can be made from fiberglass.
+
+### Lightspeed Trait
+Given from fiberglass, this trait allows to insta-mine everythinhg. (even if flying)
+
 ### Infused Soul Block
 Place a Soul Block in a Basin and pour Liquid Fiberglass on it.  
 
