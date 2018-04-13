@@ -49,6 +49,8 @@
 * [Glass Pile](https://github.com/iamshift/MineAddons2/wiki/Fiberglass-(Tinkers'-Addon)#glass-pile)
 * [Fiberglass](https://github.com/iamshift/MineAddons2/wiki/Fiberglass-(Tinkers'-Addon)#fiberglass)
 * [Liquid Fiberglass](https://github.com/iamshift/MineAddons2/wiki/Fiberglass-(Tinkers'-Addon)#liquid-fiberglass)
+* [Fiberglass Tools]()
+* [Lightspeed Trait]()
 * [Infused Soul Block](https://github.com/iamshift/MineAddons2/wiki/Fiberglass-(Tinkers'-Addon)#infused-soul-block)
 * [Infused Diamond Armor](https://github.com/iamshift/MineAddons2/wiki/Fiberglass-(Tinkers'-Addon)#infused-diamond-armor)
 * [Liquid Star](https://github.com/iamshift/MineAddons2/wiki/Fiberglass-(Tinkers'-Addon)#liquid-star)
