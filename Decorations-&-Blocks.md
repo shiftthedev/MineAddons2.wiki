@@ -44,7 +44,7 @@ Since 2.5 creation was changed to recipe
 ![](http://i67.tinypic.com/20gim55.gif)  
 
 Forgotten Water comes from melting Frozen Forgotten Water.  
-(PS: for safety reasons Ocean and Deep Ocean Biomes can't be converted)
+(PS: for safety reasons Ocean, Deep Ocean and River Biomes can't be converted)
 
 ### Scaffolding
 ![](https://github.com/iamshift/MineAddons2/blob/master/src/main/resources/assets/mineaddons/textures/blocks/scaffolding.png)  
