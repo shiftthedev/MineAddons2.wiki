@@ -73,3 +73,7 @@ Drops from Voix.
 Allows breathing under water as long as you have O2 Bottles in your inventory.  
 Can be infused in any helmet.
 ![](http://i67.tinypic.com/bg8b4z.png)
+
+### O2 Bottle
+![](https://github.com/iamshift/MineAddons2/blob/master/src/main/resources/assets/mineaddons/textures/items/o2bottle.png)  
+Created by right-clicking in "air" with an empty bottle.
