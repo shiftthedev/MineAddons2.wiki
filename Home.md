@@ -15,8 +15,8 @@
 * [Cellulose](https://github.com/iamshift/MineAddons2/wiki/Items#cellulose)
 * [Dark Core](https://github.com/iamshift/MineAddons2/wiki/Items#dark-core)
 * [Wings of the Void](https://github.com/iamshift/MineAddons2/wiki/Items#wings-of-the-void)
-* [Respirator]()
-* [O2 Bottle]()
+* [Respirator](https://github.com/iamshift/MineAddons2/wiki/Items#respirator)
+* [O2 Bottle](https://github.com/iamshift/MineAddons2/wiki/Items#o2-bottle)
 
 **Decorations & Blocks**
 * [Colorable Torch](https://github.com/iamshift/MineAddons2/wiki/Decorations-&-Blocks#colorable-torch)
