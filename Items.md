@@ -69,6 +69,7 @@ Custom wing that works just like an Elytra.
 Drops from Voix.
 
 ### Respirator
-![](https://github.com/iamshift/MineAddons2/blob/master/src/main/resources/assets/mineaddons/textures/items/respirator.png)
+![](https://github.com/iamshift/MineAddons2/blob/master/src/main/resources/assets/mineaddons/textures/items/respirator.png)  
 Allows breathing under water as long as you have O2 Bottles in your inventory.  
 Can be infused in any helmet.
+![](http://i67.tinypic.com/bg8b4z.png)
