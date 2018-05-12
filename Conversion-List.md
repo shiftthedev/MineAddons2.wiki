@@ -1,17 +1,32 @@
-### Sacred Water <-> Cursed Water  
-Wither Skeleton <-> Skeleton  
-Powered Creeper <-> Creeper  
-Cave Spider <-> Spider  
-Ghast <-> Squid  
-Endermite <-> Silverfish  
-Witch <-> Villager  
-Elder Guardian <-> Guardian  
-Blaze <-> Bat  
-Zombie Horse <-> Horse  
-Killer Rabbit <-> Rabbit  
-PigZombie <-> Zombie  
+### Sacred Water
+Wither Skeleton -> Skeleton  
+Powered Creeper -> Creeper  
+Cave Spider -> Spider  
+Ghast -> Squid  
+Endermite -> Silverfish  
+Witch -> Villager  
+Elder Guardian -> Guardian  
+Blaze -> Bat  
+Zombie Horse -> Horse  
+Killer Rabbit -> Rabbit  
+PigZombie -> Zombie  
+True Creeper -> Peace Creaper  
+Zlama -> Llama  
+iSheep -> Sheep  
+Hellhound -> Wolf
 
-True Creeper <-> Peace Creaper  
-Zlama <-> Llama  
-iSheep <-> Sheep  
-Hellhound <-> Wolf
+### Cursed Water  
+Skeleton -> Wither Skeleton
+Creeper -> Powered Creeper
+Spider -> Cave Spider
+Squid -> Ghast
+Silverfish -> Endermite
+Villager -> Witch
+Guardian -> Elder Guardian
+Bat -> Blaze
+Horse -> Zombie Horse
+Rabbit -> Killer Rabbit
+Zombie -> PigZombie
+
+### Forgotten Water
+Creeper -> Void Creeper
