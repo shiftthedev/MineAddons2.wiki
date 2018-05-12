@@ -57,4 +57,6 @@ Similar to vanilla sponge but used to remove lava instead.
 To clear a wet Lava Sponge just throw it into a Water source.
 
 ### Forgotten Anvil
-![]()
+![](https://github.com/iamshift/MineAddons2/blob/master/wiki_imgs/anvil.png)
+This ancient anvil will never break, doesn't have level limits and has the ability to apply forgotten enchantments.
+![](http://i67.tinypic.com/63wymr.png)
