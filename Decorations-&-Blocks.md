@@ -55,3 +55,6 @@ Block used to climb like a stair.
 Similar to vanilla sponge but used to remove lava instead.  
 ![](http://i65.tinypic.com/71tg29.png)  
 To clear a wet Lava Sponge just throw it into a Water source.
+
+### Forgotten Anvil
+![]()
