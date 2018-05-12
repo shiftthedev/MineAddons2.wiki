@@ -27,6 +27,7 @@
 * [Sacred / Cursed / Forgotten Water](https://github.com/iamshift/MineAddons2/wiki/Decorations-&-Blocks#sacred--cursed--forgotten-water)
 * [Scaffolding](https://github.com/iamshift/MineAddons2/wiki/Decorations-&-Blocks#scaffolding)
 * [Lava Sponge](https://github.com/iamshift/MineAddons2/wiki/Decorations-&-Blocks#lava-sponge)
+* [Forgotten Anvil](https://github.com/iamshift/MineAddons2/wiki/Decorations-&-Blocks#forgotten-anvil)
 
 **Entities**
 * [Ender Carp](https://github.com/iamshift/MineAddons2/wiki/Entities#ender-carp)
@@ -46,6 +47,9 @@
 * Rocket Boots Enchantment (Drops from Bosses)
 * Elytra / Wings Enchantment (Drops from Bosses)
 * Sponge Recipe
+* Change Carpet color
+* Forgotten Enchantments
+* Removing Enchantments
 
 **Fibergrlass (Tinkers' Addon)**
 * [Glass Pile](https://github.com/iamshift/MineAddons2/wiki/Fiberglass-(Tinkers'-Addon)#glass-pile)
