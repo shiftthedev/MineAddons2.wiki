@@ -13,3 +13,6 @@ addTableRecipe(<minecraft:dirt:0> * 2, <minecraft:gravel>, <minecraft:diamond>, 
 
 
 ### Remove Anvil Recipe
+> removeAnvilRecipe(IItemStack output)  
+
+removeAnvilRecipe(<minecraft:stone:0> * 2);
