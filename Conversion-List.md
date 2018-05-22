@@ -27,6 +27,9 @@ Bat -> Blaze
 Horse -> Zombie Horse  
 Rabbit -> Killer Rabbit  
 Zombie -> PigZombie  
+Llama -> Zlama  
+Sheep -> iSheep  
+Wolf -> Hellhound 
 
 ### Forgotten Water
 Creeper -> Void Creeper  
