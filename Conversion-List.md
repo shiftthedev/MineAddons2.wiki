@@ -16,17 +16,17 @@ iSheep -> Sheep
 Hellhound -> Wolf
 
 ### Cursed Water  
-Skeleton -> Wither Skeleton
-Creeper -> Powered Creeper
-Spider -> Cave Spider
-Squid -> Ghast
-Silverfish -> Endermite
-Villager -> Witch
-Guardian -> Elder Guardian
-Bat -> Blaze
-Horse -> Zombie Horse
-Rabbit -> Killer Rabbit
-Zombie -> PigZombie
+Skeleton -> Wither Skeleton  
+Creeper -> Powered Creeper  
+Spider -> Cave Spider  
+Squid -> Ghast  
+Silverfish -> Endermite  
+Villager -> Witch  
+Guardian -> Elder Guardian  
+Bat -> Blaze  
+Horse -> Zombie Horse  
+Rabbit -> Killer Rabbit  
+Zombie -> PigZombie  
 
 ### Forgotten Water
-Creeper -> Void Creeper
+Creeper -> Void Creeper  
