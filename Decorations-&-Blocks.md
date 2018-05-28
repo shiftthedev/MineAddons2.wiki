@@ -31,7 +31,7 @@ Custom light source.
 ![](https://github.com/iamshift/MineAddons2/blob/master/src/main/resources/assets/mineaddons/textures/blocks/soul_block.png)  
 
 ### Frozen Forgotten Water
-![](https://github.com/iamshift/MineAddons2/blob/master/src/main/resources/assets/mineaddons/textures/blocks/frozen_forgotten_icon.png)
+![](https://github.com/iamshift/MineAddons2/blob/master/src/main/resources/assets/mineaddons/textures/blocks/frozen_forgotten_icon.png)  
 Created from the contact of Sacred Water with Cursed Water.
 
 ### Sacred / Cursed / Forgotten Water
