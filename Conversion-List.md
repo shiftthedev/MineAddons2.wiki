@@ -10,7 +10,7 @@ Blaze -> Bat
 Zombie Horse -> Horse  
 Killer Rabbit -> Rabbit  
 PigZombie -> Zombie  
-True Creeper -> Peace Creaper  
+True Creeper (Creepier in 1.12+) -> Peace Creaper  
 Zlama -> Llama  
 iSheep -> Sheep  
 Hellhound -> Wolf
