@@ -77,3 +77,8 @@ Can be infused in any helmet.
 ### O2 Bottle
 ![](https://github.com/iamshift/MineAddons2/blob/master/src/main/resources/assets/mineaddons/textures/items/o2bottle.png)  
 Created by right-clicking in "air" with an empty bottle.
+
+### Mover Wand
+Used to config the mover.  
+Right Click the block you want to move in the face oposite to the direction you want it to move, then right click the mover.
+![](http://i66.tinypic.com/vrr1o4.png)
