@@ -80,6 +80,6 @@ Created by right-clicking in "air" with an empty bottle.
 
 ### Mover Wand
 Used to config the mover.  
-Right Click the block you want to move in the face oposite to the direction you want it to move, then right click the mover.
+Right Click the block you want to move in the face oposite to the direction you want it to move, then right click the mover.  
 Sneak + right click in the air to clear.  
 ![](http://i66.tinypic.com/vrr1o4.png)
