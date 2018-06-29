@@ -69,3 +69,11 @@ This ancient anvil will never break, doesn't have level limits and has the abili
 ![](http://i66.tinypic.com/2z6xeg8.png)
 ![](http://i64.tinypic.com/4dt.png)
 ![](http://i66.tinypic.com/1sobup.png)
+
+### Black Sand / Sandstone
+![](http://i67.tinypic.com/200fa5y.png)
+![](http://i66.tinypic.com/rvbj3r.png)
+![](http://i63.tinypic.com/k21bfn.png)
+![](http://i63.tinypic.com/2uikfte.png)
+![](http://i63.tinypic.com/6eodxi.png)
+![](http://i66.tinypic.com/2jc7fpj.png)
