@@ -1,4 +1,4 @@
-### Anvil Recipe
+## Anvil Recipe
 mods.mineaddons.ForgottenAnvil
 
 ### Add Anvil Recipe
@@ -17,7 +17,8 @@ removeAnvilRecipe(IItemStack output)
 > removeAnvilRecipe(<<minecraft:stone:0>> * 2);
 
 
-### Mob Convertion
+
+## Mob Convertion
 mods.mineaddons.MobConversion
 
 ### Add Convertion
