@@ -78,7 +78,7 @@ This ancient anvil will never break, doesn't have level limits and has the abili
 ![](http://i63.tinypic.com/6eodxi.png)
 ![](http://i66.tinypic.com/2jc7fpj.png)
 
-### Wireless Mover
+### Mover
 Allows to move blocks at a distance.  
 Right click with a redstone torch to change the distance the target block will move.
 ![](http://i66.tinypic.com/26052fc.png)
