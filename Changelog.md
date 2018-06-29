@@ -104,35 +104,35 @@ Fixes:
 
 # 2.9
 Fixes:
-    - fixed breaker breaking barrier block
-    - fixed forgotten enchantment dupe on ultimate armor
-    - fixed some liquids not pushing entities
-    - fixed fiber tools insta-mine
-    - fixed rocket potion staying active when no boots or boots without enchantment are equiped
-    - fixed water bucket not being destroyed on sacred / cursed water recipes
+- fixed breaker breaking barrier block
+- fixed forgotten enchantment dupe on ultimate armor
+- fixed some liquids not pushing entities
+- fixed fiber tools insta-mine
+- fixed rocket potion staying active when no boots or boots without enchantment are equiped
+- fixed water bucket not being destroyed on sacred / cursed water recipes
 
 Changes:
-    - removed mushroom island biome from mob spawnlist
-    - changed mob convertion to allow crafttweaker integration
-    - changed the dimension where frozen forgotten block turn into liquid from nether to overworld
-    - changed tinkers' fiber parts to only be castable in star casts
+- removed mushroom island biome from mob spawnlist
+- changed mob convertion to allow crafttweaker integration
+- changed the dimension where frozen forgotten block turn into liquid from nether to overworld
+- changed tinkers' fiber parts to only be castable in star casts
 
 New:
-    - added black / white sand, sandstone, sandstone slabs, sandstone stairs
-    - added duplicate enchantment to forgotten anvil
-    - added explosion when bosses spawn
-    - added fake player protection to bosses
-    - added fiberglass and nether star recipes to tinkers
-    - added harmonious material to tinkers
-    - added hungry enchantment
-    - added keybind to control fiberglass / ultimate / upgraded helmet night vision
-    - added player head creation to forgotten anvil
-    - added reaper modifier if draconic evolution detected
-    - added soul drops to all nether mobs
-    - added star casts to tinkers
-    - added timer to sacred / crused water effects
-    - added upgraded ultimate set
-    - added wireless mover block
-    - added missing materials to lightspeed trait
-    - added unbreakables list to config
-    - added more options to config to allow a better control
+- added black / white sand, sandstone, sandstone slabs, sandstone stairs
+- added duplicate enchantment to forgotten anvil
+- added explosion when bosses spawn
+- added fake player protection to bosses
+- added fiberglass and nether star recipes to tinkers
+- added harmonious material to tinkers
+- added hungry enchantment
+- added keybind to control fiberglass / ultimate / upgraded helmet night vision
+- added player head creation to forgotten anvil
+- added reaper modifier if draconic evolution detected
+- added soul drops to all nether mobs
+- added star casts to tinkers
+- added timer to sacred / crused water effects
+- added upgraded ultimate set
+- added wireless mover block
+- added missing materials to lightspeed trait
+- added unbreakables list to config
+- added more options to config to allow a better control
