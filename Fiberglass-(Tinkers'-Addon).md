@@ -48,3 +48,19 @@ And it has set bonuses:
 2 pieces - Double HP  
 3 pieces - Wither Proof  
 4 pieces - Flight
+
+### Upgraded Ultimate Armor
+![](https://github.com/iamshift/MineAddons2/blob/master/wiki_imgs/upgraded_helmet.png)
+![](https://github.com/iamshift/MineAddons2/blob/master/wiki_imgs/upgraded_chestplate.png)
+![](https://github.com/iamshift/MineAddons2/blob/master/wiki_imgs/upgraded_leggings.png)
+![](https://github.com/iamshift/MineAddons2/blob/master/wiki_imgs/upgraded_boots.png)  
+Place a Ultimate Armor in a Casting Table and pour Liquid Harmonious on it.  
+Each part give a buff:   
+Helmet - Night Vision  
+Chest - Haste  
+Leggs - Speed  
+Boots - Jump  
+And it has set bonuses:  
+2 pieces - Double HP  
+3 pieces - Wither Proof  
+4 pieces - Flight
