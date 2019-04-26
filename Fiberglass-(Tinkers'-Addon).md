@@ -49,6 +49,9 @@ And it has set bonuses:
 3 pieces - Wither Proof  
 4 pieces - Flight
 
+### Liquid Harmonious
+Alloy created by joining Liquid Fiberglass, Liquid Star and Liquid Manyullyn.  
+
 ### Upgraded Ultimate Armor
 ![](https://github.com/iamshift/MineAddons2/blob/master/wiki_imgs/upgraded_helmet.png)
 ![](https://github.com/iamshift/MineAddons2/blob/master/wiki_imgs/upgraded_chestplate.png)
